@@ -55,3 +55,27 @@ fi
 echo ""
 echo "✅ Paquetes restaurados. Reinicia el sistema para aplicar todo."
 echo "   Luego ejecuta: bash ~/dotfiles/install.sh"
+
+# ── VSCode / Code-OSS Extensions ─────────────────────────
+if command -v code &>/dev/null && [ -f "$SCRIPT_DIR/../config/vscode/extensions.txt" ]; then
+  echo ""
+  echo "[+] Instalando extensiones de VSCode/Code-OSS..."
+  while IFS= read -r ext; do
+    [ -n "$ext" ] && code --install-extension "$ext" --force 2>/dev/null && echo "   ✓ $ext"
+  done < "$SCRIPT_DIR/../config/vscode/extensions.txt"
+fi
+
+# ── Spicetify (tema Spotify) ──────────────────────────────
+if command -v spicetify &>/dev/null; then
+  echo ""
+  echo "[+] Aplicando tema Spicetify..."
+  spicetify apply 2>/dev/null || true
+fi
+
+# ── Dconf (temas GTK, iconos Papirus-Dark, cursor) ────────
+if command -v dconf &>/dev/null && [ -f "$SCRIPT_DIR/../config/dconf/user.conf" ]; then
+  echo ""
+  echo "[+] Restaurando dconf (temas, iconos, cursor)..."
+  dconf load / < "$SCRIPT_DIR/../config/dconf/user.conf" 2>/dev/null || true
+  echo "   ✓ Dconf restaurado (tema: adw-gtk3-dark, iconos: Papirus-Dark)"
+fi

@@ -1,0 +1,5 @@
+recent-connections=[{'adapter': 'B8:82:F2:56:79:4D', 'address': '78:87:11:B2:8C:B7', 'alias': 'X11mouse1', 'icon': 'input-mouse', 'name': 'Perfiles de audio y entrada', 'uuid': '00000000-0000-0000-0000-000000000000', 'time': '1777580772.1977847', 'device': '/org/bluez/hci0/dev_78_87_11_B2_8C_B7'}, {'adapter': 'B8:82:F2:56:79:4D', 'address': '78:87:12:B1:8C:B7', 'alias': 'X11mouse2', 'icon': 'input-mouse', 'name': 'Perfiles de audio y entrada', 'uuid': '00000000-0000-0000-0000-000000000000', 'time': '1777580618.2289128'}, {'adapter': 'B8:82:F2:56:79:4D', 'address': '78:87:11:B3:8C:B7', 'alias': 'X11mouse1', 'icon': 'input-mouse', 'name': 'Perfiles de audio y entrada', 'uuid': '00000000-0000-0000-0000-000000000000', 'time': '1777581437.1940024'}, {'adapter': 'B8:82:F2:56:79:4D', 'address': '78:87:12:B2:8C:B7', 'alias': 'X11mouse2', 'icon': 'input-mouse', 'name': 'Perfiles de audio y entrada', 'uuid': '00000000-0000-0000-0000-000000000000', 'time': '1777581667.9425828'}]
+cursor-size=24
+cursor-theme='default'
+gtk-theme='adw-gtk3-dark'
+icon-theme='Papirus-Dark'

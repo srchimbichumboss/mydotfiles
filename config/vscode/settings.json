@@ -1,0 +1,17 @@
+{
+  "chat.viewSessions.orientation": "stacked",
+  "workbench.colorTheme": "a7e0aa28-739a-4671-80ae-3980997e6b71",
+  "workbench.iconTheme": "charmed-warm",
+  "editor.fontSize": 18,
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "python": true
+  },
+  "jdk.jdkhome": "/home/tommy/Proyectos/Tu-HV/pyhton/oracleJdk-26",
+  "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
+  "workbench.browser.enableChatTools": true,
+  "workbench.editor.empty.hint": "hidden"
+}

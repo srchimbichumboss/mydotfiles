@@ -1,0 +1,4 @@
+[EmbedSettings]
+embed-application/pdf=false
+embed-application/x-msdownload=false
+embed-text/html=false

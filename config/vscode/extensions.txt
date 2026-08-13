@@ -1,0 +1,17 @@
+aaa-lt.charmed-nest-icons
+abusaidm.html-snippets
+adpyke.codesnap
+flixcor.html-sharp
+github.github-vscode-theme
+github.vscode-github-actions
+github.vscode-pull-request-github
+html-validate.vscode-html-validate
+kylinideteam.java
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
+oracle.oracle-java
+pkief.material-icon-theme
+redhat.java
+tonybaloney.vscode-pets
+unthrottled.doki-theme
