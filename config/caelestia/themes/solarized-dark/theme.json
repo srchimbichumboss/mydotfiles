@@ -1,0 +1,14 @@
+{
+  "name": "solarized-dark",
+  "display_name": "Solarized Dark",
+  "colors": {
+    "background": "#002B36",
+    "accent": "#268BD2",
+    "text": "#FDF6E3"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

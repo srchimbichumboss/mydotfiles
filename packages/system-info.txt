@@ -1,0 +1,12 @@
+# System Info - CachyOS
+OS: CachyOS
+Kernel: 7.1.3-2-cachyos
+CPU: AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+GPU dGPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (nvidia-580xx-dkms 580.173.02)
+GPU iGPU: AMD HawkPoint2 (mesa 3:26.1.4-1)
+WM: Hyprland
+Shell: Fish
+Terminal: Kitty
+DE extras: Waybar, Rofi, Waypaper/Hyprpaper
+Audio: PipeWire + Spicetify
+Gaming: Steam, Heroic, Wine Staging 11.13, Proton CachyOS Native 11.0, gamemode, vkd3d-proton

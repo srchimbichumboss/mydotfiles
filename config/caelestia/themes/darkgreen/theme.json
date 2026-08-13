@@ -1,0 +1,14 @@
+{
+  "name": "darkgreen",
+  "display_name": "Dark Green",
+  "colors": {
+    "background": "#23262D",
+    "accent": "#24BD5C",
+    "text": "#e0e3e4"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

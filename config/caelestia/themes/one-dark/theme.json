@@ -1,0 +1,14 @@
+{
+  "name": "one-dark",
+  "display_name": "One Dark",
+  "colors": {
+    "background": "#282c34",
+    "accent": "#61afef",
+    "text": "#abb2bf"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.42, "layers": 0.17 }
+  }
+}

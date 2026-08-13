@@ -1,0 +1,5 @@
+{
+  "name": "test",
+  "colors": { "background": "#112233", "accent": "#88c0d0", "text": "#e6eef8" },
+  "options": { "dark_theme": true, "display_wallpaper": false }
+}

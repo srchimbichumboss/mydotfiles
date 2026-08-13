@@ -1,0 +1,14 @@
+{
+  "name": "tokyo-night",
+  "display_name": "Tokyo Night",
+  "colors": {
+    "background": "#1a1b26",
+    "accent": "#7aa2f7",
+    "text": "#c0caf5"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.46, "layers": 0.19 }
+  }
+}

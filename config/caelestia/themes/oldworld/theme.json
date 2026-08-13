@@ -1,0 +1,14 @@
+{
+  "name": "oldworld",
+  "display_name": "Oldworld",
+  "colors": {
+    "background": "#121317",
+    "accent": "#aac7ff",
+    "text": "#e3e2e7"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

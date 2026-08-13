@@ -1,0 +1,41 @@
+# Archivos a ignorar — datos privados y temporales
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.bak_*
+
+# Credenciales y datos privados
+*credentials*
+*secret*
+*token*
+*password*
+*passwd*
+
+# Sesiones de browsers (nunca subir)
+BraveSoftware/
+chromium/
+opera-gx/
+firefox/
+mozilla/
+
+# Caché y datos temporales
+__pycache__/
+*.pyc
+.cache/
+cache/
+
+# Keys privadas
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Archivos de sesión de OBS (solo configs, no grabaciones)
+config/obs-studio/logs/
+config/obs-studio/profiler_data/
+
+# Heroic: datos de juegos (solo guardar config)
+config/heroic/GamesConfig/
+config/heroic/legendaryStore/
+config/heroic/gogdl/

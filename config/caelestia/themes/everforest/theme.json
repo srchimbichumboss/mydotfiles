@@ -1,0 +1,14 @@
+{
+  "name": "everforest",
+  "display_name": "Everforest",
+  "colors": {
+    "background": "#2d353b",
+    "accent": "#a7c080",
+    "text": "#d3c6aa"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.40, "layers": 0.16 }
+  }
+}

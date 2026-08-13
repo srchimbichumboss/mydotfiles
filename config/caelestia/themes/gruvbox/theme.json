@@ -1,0 +1,14 @@
+{
+  "name": "gruvbox",
+  "display_name": "Gruvbox",
+  "colors": {
+    "background": "#282828",
+    "accent": "#d79921",
+    "text": "#ebdbb2"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.38, "layers": 0.15 }
+  }
+}

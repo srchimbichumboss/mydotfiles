@@ -1,0 +1,14 @@
+{
+  "name": "catppuccin",
+  "display_name": "Catppuccin Mocha",
+  "colors": {
+    "background": "#1e1e2e",
+    "accent": "#cba6f7",
+    "text": "#cdd6f4"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.43, "layers": 0.18 }
+  }
+}

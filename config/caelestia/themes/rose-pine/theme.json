@@ -1,0 +1,14 @@
+{
+  "name": "rose-pine",
+  "display_name": "Rose Pinè",
+  "colors": {
+    "background": "#191724",
+    "accent": "#ebbcba",
+    "text": "#e0def4"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.44, "layers": 0.18 }
+  }
+}

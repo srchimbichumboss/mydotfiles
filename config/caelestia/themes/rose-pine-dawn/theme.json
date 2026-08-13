@@ -1,0 +1,14 @@
+{
+  "name": "rose-pine-dawn",
+  "display_name": "Rosé Pine Dawn",
+  "colors": {
+    "background": "#fff8f0",
+    "accent": "#897324",
+    "text": "#1e1b15"
+  },
+  "options": {
+    "dark_theme": false,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

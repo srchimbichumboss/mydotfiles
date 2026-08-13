@@ -1,0 +1,14 @@
+{
+  "name": "cosmic-dark",
+  "display_name": "Cosmic Dark",
+  "colors": {
+    "background": "#0d1117",
+    "accent": "#7dd3fc",
+    "text": "#e6eef8"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.20 }
+  }
+}

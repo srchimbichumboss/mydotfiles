@@ -1,0 +1,22 @@
+{
+  "themes": [
+    { "name": "catppuccin",       "path": "/home/tommy/.config/caelestia/themes/catppuccin",       "display_name": "Catppuccin Mocha" },
+    { "name": "catppuccin-latte", "path": "/home/tommy/.config/caelestia/themes/catppuccin-latte", "display_name": "Catppuccin Latte" },
+    { "name": "cosmic-dark",     "path": "/home/tommy/.config/caelestia/themes/cosmic-dark",     "display_name": "Cosmic Dark" },
+    { "name": "cyberpunk",       "path": "/home/tommy/.config/caelestia/themes/cyberpunk",       "display_name": "Cyberpunk" },
+    { "name": "darkgreen",       "path": "/home/tommy/.config/caelestia/themes/darkgreen",       "display_name": "Dark Green" },
+    { "name": "dracula",         "path": "/home/tommy/.config/caelestia/themes/dracula",         "display_name": "Dracula" },
+    { "name": "everblush",       "path": "/home/tommy/.config/caelestia/themes/everblush",       "display_name": "Everblush" },
+    { "name": "everforest",      "path": "/home/tommy/.config/caelestia/themes/everforest",      "display_name": "Everforest" },
+    { "name": "gothic",          "path": "/home/tommy/.config/caelestia/themes/gothic",          "display_name": "Gothic" },
+    { "name": "gruvbox",         "path": "/home/tommy/.config/caelestia/themes/gruvbox",         "display_name": "Gruvbox" },
+    { "name": "nord",            "path": "/home/tommy/.config/caelestia/themes/nord",            "display_name": "Nord" },
+    { "name": "one-dark",        "path": "/home/tommy/.config/caelestia/themes/one-dark",        "display_name": "One Dark" },
+    { "name": "oldworld",        "path": "/home/tommy/.config/caelestia/themes/oldworld",        "display_name": "Oldworld" },
+    { "name": "rose-pine",       "path": "/home/tommy/.config/caelestia/themes/rose-pine",       "display_name": "Rosé Pine" },
+    { "name": "rose-pine-dawn",  "path": "/home/tommy/.config/caelestia/themes/rose-pine-dawn",  "display_name": "Rosé Pine Dawn" },
+    { "name": "solarized-light", "path": "/home/tommy/.config/caelestia/themes/solarized-light", "display_name": "Solarized Light" },
+    { "name": "solarized-dark",  "path": "/home/tommy/.config/caelestia/themes/solarized-dark",  "display_name": "Solarized Dark" },
+    { "name": "tokyo-night",     "path": "/home/tommy/.config/caelestia/themes/tokyo-night",     "display_name": "Tokyo Night" }
+  ]
+}

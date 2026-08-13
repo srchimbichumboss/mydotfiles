@@ -1,0 +1,85 @@
+{
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 1.144158127545825
+            }
+        },
+        "rounding": {
+            "scale": 1.127239851804124
+        },
+        "transparency": {
+            "base": 0.4537290592783505,
+            "enabled": true,
+            "layers": 0.1878221649484536
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "enabled": true,
+            "invertColors": false,
+            "position": "bottom-right",
+            "shadow": {
+                "opacity": 0.7395285866477272
+            }
+        },
+        "enabled": false,
+        "wallpaperEnabled": true
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": false,
+            "inverted": false
+        },
+        "clock": {
+            "background": false,
+            "showDate": true
+        },
+        "dragThreshold": 20,
+        "persistent": true,
+        "popouts": {
+            "activeWindow": true,
+            "statusIcons": true
+        },
+        "showOnHover": true,
+        "status": {
+            "showAudio": false,
+            "showKbLayout": true,
+            "showLockStatus": true,
+            "showMicrophone": false,
+            "showNetwork": true
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "maxWindowIcons": 6,
+            "occupiedBg": true,
+            "shown": 4
+        }
+    },
+    "border": {
+        "rounding": 11,
+        "thickness": 0
+    },
+    "launcher": {
+        "favouriteApps": [
+            "spotify",
+            "Deadlock",
+            "opera-gx",
+            "steam"
+        ],
+        "useFuzzy": {
+            "actions": true,
+            "apps": true,
+            "schemes": true,
+            "variants": true,
+            "wallpapers": true
+        }
+    },
+    "services": {
+        "gpuType": "NVIDIA",
+        "lyricsBackend": "NetEase"
+    },
+    "utilities": {
+        "maxToasts": 3
+    }
+}

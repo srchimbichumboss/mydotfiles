@@ -1,0 +1,14 @@
+{
+  "name": "everblush",
+  "display_name": "Everblush",
+  "colors": {
+    "background": "#141B1E",
+    "accent": "#8CCFB0",
+    "text": "#E8E8E8"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

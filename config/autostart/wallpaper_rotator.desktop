@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Exec=/home/tommy/cambiar_fondo.sh
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name=Rotador de Fondos
+Comment=Cambia el fondo cada minuto

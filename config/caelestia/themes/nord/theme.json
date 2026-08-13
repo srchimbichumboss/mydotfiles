@@ -1,0 +1,14 @@
+{
+  "name": "nord",
+  "display_name": "Nord",
+  "colors": {
+    "background": "#2e3440",
+    "accent": "#88c0d0",
+    "text": "#eceff4"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.40, "layers": 0.16 }
+  }
+}

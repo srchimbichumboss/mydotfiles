@@ -1,0 +1,14 @@
+{
+  "name": "cyberpunk",
+  "display_name": "Cyberpunk",
+  "colors": {
+    "background": "#0d0221",
+    "accent": "#bf5fff",
+    "text": "#00ffcc"
+  },
+  "options": {
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.50, "layers": 0.22 }
+  }
+}

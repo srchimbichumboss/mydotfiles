@@ -1,0 +1,14 @@
+{
+  "name": "catppuccin-latte",
+  "display_name": "Catppuccin Latte",
+  "colors": {
+    "background": "#f8f9fc",
+    "accent": "#3e7b9f",
+    "text": "#191c1e"
+  },
+  "options": {
+    "dark_theme": false,
+    "display_wallpaper": false,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}

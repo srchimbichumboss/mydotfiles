@@ -1,0 +1,14 @@
+{
+  "name":"gothic",
+  "display_name":"Gothic",
+  "colors":{
+    "background":"#0b0b0f",
+    "accent":"#7b2b6f",
+    "text":"#e6e1e8"
+  },
+  "options":{
+    "dark_theme": true,
+    "display_wallpaper": true,
+    "transparency": { "base": 0.45, "layers": 0.19 }
+  }
+}
